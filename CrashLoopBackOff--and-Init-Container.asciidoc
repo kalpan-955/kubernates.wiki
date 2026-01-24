@@ -9,3 +9,7 @@ deployment.yaml and secrete.yaml  ofter run this 2 files only you will get the C
 or
 
 CrashLoopBackOff happens when a container keeps crashing after start, so Kubernetes repeatedly restarts it with a delay.
+
+
+*What is Init Container?*
+An Init Container is a container that runs before the main application container starts.
