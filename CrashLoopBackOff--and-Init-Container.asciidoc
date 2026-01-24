@@ -13,3 +13,7 @@ CrashLoopBackOff happens when a container keeps crashing after start, so Kuberne
 
 *What is Init Container?*
 An Init Container is a container that runs before the main application container starts.
+
+or
+
+“Init containers are special containers that run before the main container to do setup tasks like checking dependencies or preparing configuration.”
