@@ -1,0 +1,11 @@
+deployment.yaml and secrete.yaml  ofter run this 2 files only you will get the CrashLoopBackOff bcz we ddint implemented the logic so only 
+
+what is CrashLoopBackOff and why this error came?
+
+**The container starts → crashes → Kubernetes restarts it → crashes again → repeat**
+
+ans:  After multiple fast failures, Kubernetes waits longer and longer before restarting. That waiting state is called BackOff.
+
+or
+
+CrashLoopBackOff happens when a container keeps crashing after start, so Kubernetes repeatedly restarts it with a delay.
