@@ -4,7 +4,7 @@ what is CrashLoopBackOff and why this error came?
 
 **The container starts → crashes → Kubernetes restarts it → crashes again → repeat**
 
-ans:  After multiple fast failures, Kubernetes waits longer and longer before restarting. That waiting state is called BackOff.
+*ans*:  After multiple fast failures, Kubernetes waits longer and longer before restarting. That waiting state is called BackOff.
 
 or
 
